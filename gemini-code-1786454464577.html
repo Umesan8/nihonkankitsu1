@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>日本柑橘 | 太陽の恵みを届ける柑橘農園</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ヘッダー -->
+  <header class="header">
+    <div class="container header-container">
+      <h1 class="logo">日本柑橘</h1>
+      <nav class="nav">
+        <ul>
+          <li><a href="#about">農園について</a></li>
+          <li><a href="#products">商品紹介</a></li>
+          <li><a href="#contact">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ヒーローセクション -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>太陽と潮風が育む、極上の甘み</h2>
+      <p>こだわり抜いた栽培方法で、一口で笑顔になる柑橘をお届けします。</p>
+      <a href="#products" class="btn">商品を見る</a>
+    </div>
+  </section>
+
+  <!-- 農園について -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">日本柑橘のこだわり</h2>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>土づくりへの情熱</h3>
+          <p>有機肥料を中心に使用し、微生物が豊かな土壌で根から元気に育てています。</p>
+        </div>
+        <div class="about-card">
+          <h3>樹上完熟出荷</h3>
+          <p>ギリギリまで太陽の光を浴びせ、甘みとコクが最も乗った時期に収穫します。</p>
+        </div>
+        <div class="about-card">
+          <h3>徹底した品質管理</h3>
+          <p>一つひとつ手作業で選別し、傷をつけずにフレッシュな状態でお届けします。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 商品紹介 -->
+  <section id="products" class="section bg-light">
+    <div class="container">
+      <h2 class="section-title">取扱商品</h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <div class="product-image-placeholder">温州みかん</div>
+          <div class="product-info">
+            <h3>温州みかん（高級選別）</h3>
+            <p>ジューシーでコクのある定番のみかんです。</p>
+            <p class="price">¥3,500 / 5kg</p>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image-placeholder">高級柑橘</div>
+          <div class="product-info">
+            <h3>特選 中晩柑セット</h3>
+            <p>旬の希少品種を集めた贈答用ギフトセットです。</p>
+            <p class="price">¥4,800 / 3kg</p>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image-placeholder">100%ジュース</div>
+          <div class="product-info">
+            <h3>無添加 ストレートジュース</h3>
+            <p>完熟みかんをそのまま搾った濃厚ジュース。</p>
+            <p class="price">¥2,400 / 720ml×2本</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- お問い合わせ -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title">お問い合わせ・ご注文</h2>
+      <form id="contactForm" class="contact-form">
+        <div class="form-group">
+          <label for="name">お名前</label>
+          <input type="text" id="name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">メールアドレス</label>
+          <input type="email" id="email" required>
+        </div>
+        <div class="form-group">
+          <label for="message">メッセージ</label>
+          <textarea id="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn">送信する</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- フッター -->
+  <footer class="footer">
+    <p>&copy; 農業法人 日本柑橘 All Rights Reserved.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
